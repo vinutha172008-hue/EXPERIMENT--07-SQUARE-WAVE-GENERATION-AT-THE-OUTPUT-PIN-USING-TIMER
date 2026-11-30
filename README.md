@@ -362,7 +362,7 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 
 ## DUTY CYCLE AND FREQUENCY CALCULATION 
-
+```
 Timer = TIM2
 HCLK = 16 MHz
 APB1 Prescaler = 1
@@ -370,31 +370,32 @@ PCLK1 = 16 MHz
 Timer Clock = 16 MHz
 Prescaler (PSC) = 0
 Counter Period (ARR) = 1000
-
-# FOR PULSE AT 500
-
+```
+## FOR PULSE AT 500
+```
 TON = 500 × 0.0625 = 31.25 µs
 TOFF = (1001 − 500) × 0.0625 = 31.3125 µs
 Total Time = 31.25 + 31.3125 = 62.5625 µs
 Duty Cycle = (500 / 1001) × 100 = 49.95% approx (50%)
 Frequency = 1 / (62.5625 × 10⁻⁶) = 15,984.02 Hz
-
-# FOR PULSE AT 700
-
+```
+## FOR PULSE AT 700
+```
 TON = 700 × 0.0625 = 43.75 µs
 TOFF = (1001 − 700) × 0.0625 = 18.8125 µs
 Total Time = 43.75 + 18.8125 = 62.5625 µs
 Duty Cycle = (700 / 1001) × 100 = 69.93%
 Frequency = 1 / (62.5625 × 10⁻⁶) = 15,984.02 Hz
+```
 
-
-# FOR PULSE AT 900
+## FOR PULSE AT 900
+```
 TON = 900 × 0.0625 = 56.25 µs
 TOFF = (1001 − 900) × 0.0625 = 6.3125 µs
 Total Time = 56.25 + 6.3125 = 62.5625 µs
 Duty Cycle = (900 / 1001) × 100 = 89.91%
 Frequency = 1 / (62.5625 × 10⁻⁶) = 15,984.02 Hz
-
+```
 
 ## Result :
 A PWM Signal is generated using the following frequency and various duty cycles are simulated 
